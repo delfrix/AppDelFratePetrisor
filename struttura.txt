@@ -1,0 +1,3 @@
+login --> l'utente viene messo nel database --->
+ si vedono tutti i corsi --> 
+se clicco su un corso visualizzo tutte le informazioni 
